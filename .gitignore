@@ -1,0 +1,7 @@
+vivado*
+obj_dir
+xsim.dir
+*.wdb
+*.log
+*.jou
+*.pb
